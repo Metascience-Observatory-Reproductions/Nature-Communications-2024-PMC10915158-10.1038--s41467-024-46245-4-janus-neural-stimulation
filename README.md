@@ -12,6 +12,10 @@
 
 Han, M., Yildiz, E., Bozuyuk, U., Aydin, A., Yu, Y., Bhargava, A., Karaz, S., Sitti, M. "Janus microparticles-based targeted and spatially-controlled piezoelectric neural stimulation via low-intensity focused ultrasound". *Nature Communications* 15, 2013 (2024). [doi:10.1038/s41467-024-46245-4](https://doi.org/10.1038/s41467-024-46245-4) · [Europe PMC PMC10915158](https://europepmc.org/article/PMC/PMC10915158)
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Dataset
 
 The Source Data workbook `41467_2024_46245_MOESM9_ESM.xlsx` (Supplementary information, "Source data"). `source_data_fig2-3.csv` transcribes every numeric cell of the six sheets with the sheet's own column headers. The captions describe them as electrophysiology and calcium-imaging results from primary hippocampal neurons:
@@ -255,7 +259,3 @@ cd rngdetect_replay_kit && python replay.py && octave --no-gui --quiet replay.m
 ```
 
 **Funding stated** (Acknowledgements). "This work was funded by the Max Planck Society and German Research Foundation (Deutsche Forschungsgemeinschaft; DFG) within the Priority Program 2311, grant number 465186293. E.Y. received funding from the European Union’s Horizon 2020 research and innovation program under the Marie Skłodowska-Curie grant agreement number: 101059593."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
